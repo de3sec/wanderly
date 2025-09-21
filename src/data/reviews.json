@@ -1,0 +1,62 @@
+[
+  {
+    "id": "r1",
+    "experienceId": "1",
+    "rating": 5,
+    "text": "Absolutely magical experience! The tea master was incredibly knowledgeable and the temple setting was breathtaking. A must-do in Kyoto.",
+    "date": "2024-01-15",
+    "user": {
+      "id": "u1",
+      "name": "Sarah M.",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108755-2616b612b000?w=100&h=100&fit=crop&crop=face"
+    }
+  },
+  {
+    "id": "r2",
+    "experienceId": "1",
+    "rating": 5,
+    "text": "Perfect introduction to Japanese culture. The ceremony was peaceful and the matcha was delicious. Highly recommend!",
+    "date": "2024-01-10",
+    "user": {
+      "id": "u2",
+      "name": "David L.",
+      "avatarUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
+    }
+  },
+  {
+    "id": "r3",
+    "experienceId": "2",
+    "rating": 5,
+    "text": "Nonna was amazing! She taught us family recipes that have been passed down for generations. The pasta was incredible.",
+    "date": "2024-01-12",
+    "user": {
+      "id": "u3",
+      "name": "Maria R.",
+      "avatarUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face"
+    }
+  },
+  {
+    "id": "r4",
+    "experienceId": "3",
+    "rating": 5,
+    "text": "What an incredible night! The salsa lessons were fun and the locals were so welcoming. Havana's nightlife is unbeatable.",
+    "date": "2024-01-08",
+    "user": {
+      "id": "u4",
+      "name": "Carlos J.",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
+    }
+  },
+  {
+    "id": "r5",
+    "experienceId": "4",
+    "rating": 5,
+    "text": "Epic surf session at sunrise! The instructor was patient and knowledgeable. Uluwatu is definitely world-class.",
+    "date": "2024-01-05",
+    "user": {
+      "id": "u5",
+      "name": "Jake S.",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face"
+    }
+  }
+] 

@@ -1,0 +1,216 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 80px 20px 20px;
+  overflow-y: auto;
+}
+
+.modal {
+  background: white;
+  border-radius: 32px;
+  padding: 32px;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 850px;
+  position: relative;
+}
+
+.searchForm {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1px solid #dddddd;
+  border-radius: 40px;
+  padding: 8px;
+  gap: 0;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.field {
+  flex: 1;
+  position: relative;
+  
+  &.active {
+    background: white;
+    border-radius: 32px;
+    box-shadow: 0 0 0 2px #222222;
+  }
+}
+
+.fieldButton {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 16px 24px;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 32px;
+  transition: background-color 150ms ease;
+  
+  &:hover {
+    background: #f7f7f7;
+  }
+}
+
+.fieldLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: #222222;
+  margin-bottom: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.fieldValue {
+  font-size: 14px;
+  color: #717171;
+  
+  .field.active & {
+    color: #222222;
+  }
+}
+
+.divider {
+  width: 1px;
+  height: 32px;
+  background: #dddddd;
+  margin: 0 4px;
+}
+
+.searchButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #FF385C;
+  color: white;
+  border: none;
+  border-radius: 32px;
+  padding: 32px 20px;
+  margin-left: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+  white-space: nowrap;
+  
+  &:hover {
+    background: #E11D48;
+  }
+  
+  svg {
+    flex-shrink: 0;
+  }
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 16px;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+}
+
+.dropdownContent {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  min-width: 400px;
+}
+
+.locationInput {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 16px;
+  outline: none;
+  
+  &:focus {
+    border-color: #222222;
+  }
+}
+
+.suggestions {
+  h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #222222;
+    margin: 0 0 12px 0;
+  }
+}
+
+.suggestion {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 16px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  color: #222222;
+  transition: background-color 150ms ease;
+  
+  &:hover {
+    background: #f7f7f7;
+  }
+}
+
+.suggestionIcon {
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .overlay {
+    padding: 20px 16px;
+  }
+  
+  .modal {
+    padding: 24px 16px;
+  }
+  
+  .searchForm {
+    flex-direction: column;
+    padding: 16px;
+    border-radius: 16px;
+  }
+  
+  .field {
+    width: 100%;
+  }
+  
+  .divider {
+    width: 100%;
+    height: 1px;
+    margin: 8px 0;
+  }
+  
+  .searchButton {
+    width: 100%;
+    margin-top: 8px;
+  }
+  
+  .dropdownContent {
+    min-width: 100%;
+    padding: 16px;
+  }
+} 

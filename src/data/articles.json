@@ -1,0 +1,35 @@
+[
+  {
+    "id": "a1",
+    "slug": "best-cultural-experiences-asia",
+    "title": "The 10 Most Authentic Cultural Experiences in Asia",
+    "body": "From ancient tea ceremonies in Kyoto to traditional cooking classes in Bangkok, Asia offers some of the world's most immersive cultural experiences. Here are our top picks for travelers seeking authentic connections with local traditions...",
+    "coverImage": {
+      "url": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=1200&h=800&fit=crop",
+      "alt": "Traditional Asian temple"
+    },
+    "relatedExperiences": ["1", "6"]
+  },
+  {
+    "id": "a2",
+    "slug": "european-food-adventures",
+    "title": "A Foodie's Guide to Europe's Hidden Culinary Gems",
+    "body": "Beyond the famous restaurants and tourist traps lie Europe's true culinary treasures. Join local families, learn traditional recipes, and discover the stories behind the food that defines each region...",
+    "coverImage": {
+      "url": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&h=800&fit=crop",
+      "alt": "European cooking class"
+    },
+    "relatedExperiences": ["2"]
+  },
+  {
+    "id": "a3",
+    "slug": "adventure-travel-safety-guide",
+    "title": "Adventure Travel Safety: Your Complete Guide to Thrilling Experiences",
+    "body": "Adventure travel doesn't have to mean compromising on safety. From surfing in Indonesia to salsa dancing in Cuba, here's how to embrace excitement while staying secure...",
+    "coverImage": {
+      "url": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=1200&h=800&fit=crop",
+      "alt": "Adventure travel scene"
+    },
+    "relatedExperiences": ["3", "4"]
+  }
+] 

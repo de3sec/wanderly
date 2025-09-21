@@ -1,0 +1,216 @@
+[
+  {
+    "id": "1",
+    "slug": "tea-ceremony-kyoto",
+    "title": "Traditional Tea Ceremony in Historic Kyoto",
+    "summary": "Learn the ancient art of Japanese tea ceremony in a 400-year-old temple setting.",
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1544427920-c49ccfb85579?w=800&h=600&fit=crop",
+      "alt": "Traditional Japanese tea ceremony"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1544427920-c49ccfb85579?w=800&h=600&fit=crop",
+        "alt": "Tea ceremony setup"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&h=600&fit=crop",
+        "alt": "Historic temple interior"
+      }
+    ],
+    "location": {
+      "city": "Kyoto",
+      "country": "Japan",
+      "lat": 35.0116,
+      "lng": 135.7681
+    },
+    "categories": ["Culture", "Food & Drink"],
+    "priceFrom": { "amount": 45, "currency": "USD" },
+    "duration": "2 hours",
+    "rating": 4.94,
+    "reviewCount": 221,
+    "provider": "Kyoto Tea Masters",
+    "itinerary": [
+      { "time": "10:00", "title": "Welcome & Introduction", "description": "Meet your tea master and learn about the ceremony's history" },
+      { "time": "10:30", "title": "Preparation Ritual", "description": "Observe and participate in the traditional preparation" },
+      { "time": "11:00", "title": "Tea Tasting", "description": "Enjoy matcha tea and traditional sweets" }
+    ],
+    "inclusions": ["Tea ceremony participation", "Matcha tea and sweets", "English-speaking guide"],
+    "exclusions": ["Transportation", "Additional food and drinks"]
+  },
+  {
+    "id": "2",
+    "slug": "pasta-rome",
+    "title": "Make Pasta with a Roman Nonna",
+    "summary": "Learn authentic Italian pasta-making techniques from a local grandmother in her home kitchen.",
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=800&h=600&fit=crop",
+      "alt": "Fresh pasta making"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=800&h=600&fit=crop",
+        "alt": "Pasta making process"
+      }
+    ],
+    "location": {
+      "city": "Rome",
+      "country": "Italy",
+      "lat": 41.9028,
+      "lng": 12.4964
+    },
+    "categories": ["Food & Drink", "Culture"],
+    "priceFrom": { "amount": 62, "currency": "USD" },
+    "duration": "3 hours",
+    "rating": 4.87,
+    "reviewCount": 158,
+    "provider": "Nonna's Kitchen",
+    "itinerary": [
+      { "time": "14:00", "title": "Market Visit", "description": "Shop for fresh ingredients at local market" },
+      { "time": "15:00", "title": "Pasta Making", "description": "Learn traditional techniques from Nonna" },
+      { "time": "16:30", "title": "Cooking & Eating", "description": "Cook your pasta and enjoy with wine" }
+    ],
+    "inclusions": ["Pasta making lesson", "Market tour", "Lunch with wine", "Recipe cards"],
+    "exclusions": ["Transportation to meeting point"]
+  },
+  {
+    "id": "3",
+    "slug": "salsa-havana",
+    "title": "Night Salsa Dancing in Old Havana",
+    "summary": "Experience authentic Cuban salsa culture with locals in historic Old Havana venues.",
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=800&h=600&fit=crop",
+      "alt": "Salsa dancing in Cuba"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=800&h=600&fit=crop",
+        "alt": "Cuban salsa dancing"
+      }
+    ],
+    "location": {
+      "city": "Havana",
+      "country": "Cuba",
+      "lat": 23.1136,
+      "lng": -82.3666
+    },
+    "categories": ["Nightlife", "Culture", "Music"],
+    "priceFrom": { "amount": 38, "currency": "USD" },
+    "duration": "4 hours",
+    "rating": 4.91,
+    "reviewCount": 302,
+    "provider": "Havana Nights",
+    "itinerary": [
+      { "time": "19:00", "title": "Salsa Lesson", "description": "Learn basic salsa steps with professional instructors" },
+      { "time": "20:00", "title": "Local Venues", "description": "Visit authentic Cuban dance halls" },
+      { "time": "21:30", "title": "Dance with Locals", "description": "Practice your moves with friendly locals" }
+    ],
+    "inclusions": ["Salsa lesson", "Venue entry fees", "Local guide", "Welcome drink"],
+    "exclusions": ["Additional drinks", "Transportation"]
+  },
+  {
+    "id": "4",
+    "slug": "surf-bali",
+    "title": "Sunrise Surf Lessons at Uluwatu",
+    "summary": "Catch perfect waves at one of Bali's most famous surf breaks with expert local instructors.",
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=800&h=600&fit=crop",
+      "alt": "Surfing at Uluwatu Bali"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=800&h=600&fit=crop",
+        "alt": "Uluwatu surf break"
+      }
+    ],
+    "location": {
+      "city": "Uluwatu",
+      "country": "Indonesia",
+      "lat": -8.8290,
+      "lng": 115.0844
+    },
+    "categories": ["Sports", "Adventure", "Water Activities"],
+    "priceFrom": { "amount": 55, "currency": "USD" },
+    "duration": "3 hours",
+    "rating": 4.85,
+    "reviewCount": 98,
+    "provider": "Bali Surf Academy",
+    "itinerary": [
+      { "time": "05:30", "title": "Beach Arrival", "description": "Meet at Uluwatu beach for sunrise session" },
+      { "time": "06:00", "title": "Surf Theory", "description": "Beach lesson on surfing fundamentals" },
+      { "time": "06:30", "title": "Water Practice", "description": "Guided surfing practice in the waves" }
+    ],
+    "inclusions": ["Surfboard rental", "Wetsuit", "Professional instructor", "Photos"],
+    "exclusions": ["Transportation", "Breakfast"]
+  },
+  {
+    "id": "5",
+    "slug": "art-paris",
+    "title": "Private Louvre Tour with Art Historian",
+    "summary": "Skip the lines and explore the world's most famous museum with an expert art historian guide.",
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800&h=600&fit=crop",
+      "alt": "Louvre Museum Paris"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800&h=600&fit=crop",
+        "alt": "Louvre exterior"
+      }
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8606,
+      "lng": 2.3376
+    },
+    "categories": ["Culture", "Art", "Museums"],
+    "priceFrom": { "amount": 120, "currency": "USD" },
+    "duration": "3 hours",
+    "rating": 4.92,
+    "reviewCount": 167,
+    "provider": "Paris Art Tours",
+    "itinerary": [
+      { "time": "10:00", "title": "Skip-the-Line Entry", "description": "Meet your guide and enter through priority access" },
+      { "time": "10:15", "title": "Masterpiece Tour", "description": "See Mona Lisa, Venus de Milo, and other highlights" },
+      { "time": "12:00", "title": "Hidden Gems", "description": "Discover lesser-known treasures with expert insights" }
+    ],
+    "inclusions": ["Skip-the-line tickets", "Expert art historian guide", "Small group (max 8 people)"],
+    "exclusions": ["Food and drinks", "Transportation"]
+  },
+  {
+    "id": "6",
+    "slug": "cooking-bangkok",
+    "title": "Thai Street Food Cooking Class",
+    "summary": "Learn to cook authentic Thai street food dishes in a local market and kitchen setting.",
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&h=600&fit=crop",
+      "alt": "Thai cooking class"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&h=600&fit=crop",
+        "alt": "Thai cooking ingredients"
+      }
+    ],
+    "location": {
+      "city": "Bangkok",
+      "country": "Thailand",
+      "lat": 13.7563,
+      "lng": 100.5018
+    },
+    "categories": ["Food & Drink", "Culture"],
+    "priceFrom": { "amount": 42, "currency": "USD" },
+    "duration": "4 hours",
+    "rating": 4.88,
+    "reviewCount": 243,
+    "provider": "Bangkok Cooking School",
+    "itinerary": [
+      { "time": "09:00", "title": "Market Tour", "description": "Explore local market and select fresh ingredients" },
+      { "time": "10:30", "title": "Cooking Class", "description": "Learn to prepare 4 traditional dishes" },
+      { "time": "12:30", "title": "Feast Time", "description": "Enjoy your creations with fellow participants" }
+    ],
+    "inclusions": ["Market tour", "Cooking class", "All ingredients", "Lunch", "Recipe book"],
+    "exclusions": ["Hotel pickup", "Additional beverages"]
+  }
+] 
